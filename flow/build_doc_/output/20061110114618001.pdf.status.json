@@ -7,21 +7,50 @@
     "record_hash": "c645d95d5c8a1cac"
   },
   "state": {
-    "last_revision": 7,
+    "last_revision": 21,
     "edits_file": "20061110114618001.pdf.edits.yml",
     "edits_hash": "",
-    "steps": {
-      "gcv_page": {
-        "status": "failed",
-        "reason": "RuntimeError: Cloud Vision: The service is currently unavailable.",
-        "at": "2026-12-07T02:13:14.744743+00:00"
-      }
+    "steps": {},
+    "steps_seen": {
+      "import": "79c89b9c2d078038b5c64ca458a376c57526d232550315d33793adb065f8fce5 79c89b9c2d078038b5c64ca458a376c57526d232550315d33793adb065f8fce5 1",
+      "text": "a42829b07695ea7a 58be5ac4ec0cda69 1",
+      "text_kind": "751489801d229baa dd47ca368758e9ab 1",
+      "page_ocr": "684a6dd0a6e7e1db 29b01edd1ff68410 1",
+      "ocr_doubt": "fe14d5ecb597beba 2ab033de544c68d0 1",
+      "budget_ocr": "714162339c912e05 5fd73ae27ec0eb1c 1",
+      "gcv_page": "ee675b4155d73c3d a0621969f71aad8f 1",
+      "words": "b439b2b4b98f6d08 e29c9e37ba9b22c3 1",
+      "text_check": "1259f8699b893a7f 9623eba2af9e21fa 1",
+      "shapes": "e983853561de7135 e6c9884d7b1cba61 1",
+      "lines": "9f44941a627044a0 87f9b39f1d46fcb1 1",
+      "layout": "6a270eb0fd01d63b f5715ebe98ede7ec 1",
+      "tables": "66d808e6e65c4762 3f1732e62ff46107 1",
+      "table_check": "b86d843a64760350 34184226fde45dcb 1",
+      "split": "fb7953190cc4f857 b504267accc0fd9e 1",
+      "roles": "62dd792c496d0794 f002ec691327b081 1",
+      "lists": "8cd869e4cccdf9ba 1b3afa1c845cf1df 1",
+      "role_check": "9047b7b8013ba759 3f4f0f17e8faa897 1",
+      "block_check": "2cc3694decdda40f cc8e9943e865ead4 1",
+      "values": "0aacda83e24be225 4f63be1dd6cb0acb 1",
+      "issues_report": "1ee78912b719f49d - 1",
+      "repeats_report": "9e70befee5ecbc75 - 1",
+      "tables_report": "1a80ff271aae4882 - 1"
     }
   },
-  "status": "failed",
+  "status": "done",
   "issues": {
-    "total": 3,
+    "total": 5,
     "by_code": {
+      "core:block_unfinished": {
+        "severity": "info",
+        "count": 1,
+        "step": "block_check"
+      },
+      "core:date_order": {
+        "severity": "warning",
+        "count": 1,
+        "step": "role_check"
+      },
       "core:text_left": {
         "severity": "info",
         "count": 3,
@@ -54,19 +83,86 @@
       "task": "budget_tagger",
       "version": "1",
       "config_hash": "3feeda465e823c2e"
+    },
+    "gcv_page": {
+      "task": "page_ocr",
+      "version": "1",
+      "config_hash": "e4e534f5976d2e9a"
+    },
+    "words": {
+      "task": "pick",
+      "version": "1",
+      "config_hash": "9b85476aebb911e4"
+    },
+    "text_check": {
+      "task": "deva_check",
+      "version": "2",
+      "config_hash": "9a1b77773d6e120b"
+    },
+    "shapes": {
+      "task": "pdf_shapes",
+      "version": "1",
+      "config_hash": "36998248cd95227f"
+    },
+    "lines": {
+      "task": "ruled_lines",
+      "version": "1",
+      "config_hash": "8e98afcc6ccfb907"
+    },
+    "layout": {
+      "task": "pdftable_finder",
+      "version": "4",
+      "config_hash": "340226968acbc351"
+    },
+    "tables": {
+      "task": "pdftable_cells",
+      "version": "4",
+      "config_hash": "45d4351484c281d2"
+    },
+    "table_check": {
+      "task": "ruled_table_check",
+      "version": "1",
+      "config_hash": "77b024489bab893f"
+    },
+    "split": {
+      "task": "section_splitter",
+      "version": "2",
+      "config_hash": "74c13122b03cd09f"
+    },
+    "roles": {
+      "task": "pattern_tagger",
+      "version": "1",
+      "config_hash": "ad47b9bbf97bc4c3"
+    },
+    "lists": {
+      "task": "list_finder",
+      "version": "2",
+      "config_hash": "ca8c008a37ab79e8"
+    },
+    "role_check": {
+      "task": "pattern_check",
+      "version": "1",
+      "config_hash": "13dc2becc37c4f9c"
+    },
+    "block_check": {
+      "task": "block_check",
+      "version": "1",
+      "config_hash": "d7547d9eb4bde633"
+    },
+    "values": {
+      "task": "value_tagger",
+      "version": "1",
+      "config_hash": "a4cacb04eb078be5"
     }
   },
   "pages": 3,
   "image_pages": 3,
   "output": {
     "path": "../../export/build_doc_/20061110114618001.pdf.govdoc.json.zst",
-    "sha256": "98b012e84d253440151b47e5234f6069cd33023723e41e46cc2e9da5b27415a7",
-    "size": 19054,
-    "revision": 6
+    "sha256": "e8a190d4e7daf398f1cc3b318441deb36a647e22608210773fe8d8b30847f01a",
+    "size": 41706,
+    "revision": 21
   },
   "fingerprint_applies": "4f093582ffd9ba6a",
-  "problem": {
-    "step": "gcv_page",
-    "reason": "RuntimeError: Cloud Vision: The service is currently unavailable."
-  }
+  "fingerprint": "2cd9cb5818c59c15"
 }
