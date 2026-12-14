@@ -8,15 +8,21 @@
     "sha1": "RXY2QRIWAZKREXJ6PYAFIZ44KMSOD3VC"
   },
   "state": {
-    "last_revision": 36,
+    "last_revision": 39,
     "edits_file": "201401041111067328.pdf.edits.yml",
     "edits_hash": "",
-    "steps": {},
+    "steps": {
+      "page_ocr": {
+        "status": "waiting",
+        "reason": "indic: deferred to a batch (/Users/mukund/orgpedia/mahnew/mahsanit/flow/build_doc_/batches/not_sent.jsonl)",
+        "at": "2026-12-14T22:49:03.010885+00:00"
+      }
+    },
     "steps_seen": {
       "import": "79f64b62e94cf3524eb7c078b1153fdb005676b1c6cdded328d0b977f77e71a0 79f64b62e94cf3524eb7c078b1153fdb005676b1c6cdded328d0b977f77e71a0 1",
       "text": "adf4efc4581e634c dadccdd144402904 1",
-      "text_kind": "15b883ad6d6e4ad2 256aae51360050e6 1",
-      "page_ocr": "- - 0",
+      "text_kind": "d67f3f3ffb855dc7 b66fcdba172c1647 1",
+      "page_ocr": "- - 1",
       "ocr_doubt": "5b3f035a448e5acd 23e4242c68aaa1b1 1",
       "budget_ocr": "d179086cf49f84ae 19cb483bc76ecbf3 1",
       "gcv_page": "- - 0",
@@ -33,18 +39,23 @@
       "role_check": "d2e6c0d1047f1e0d 6fb812cdf25c9347 1",
       "block_check": "26f2ab4d9309d65d 6fb812cdf25c9347 1",
       "values": "22beb06c32568bd6 fe3bb32bc198433f 1",
-      "issues_report": "217fde46182aa2de - 1",
-      "repeats_report": "e5f00716b1ceff5f - 1",
-      "tables_report": "bbce525498f152e5 - 1"
+      "issues_report": "67c2523e2e589cfc - 1",
+      "repeats_report": "1994bb95cad48e88 - 1",
+      "tables_report": "b3f8c55983f54368 - 1"
     }
   },
-  "status": "done",
+  "status": "waiting",
   "issues": {
-    "total": 4,
+    "total": 2,
     "by_code": {
       "core:text_broken_reph": {
         "severity": "warning",
-        "count": 4,
+        "count": 1,
+        "step": "text"
+      },
+      "core:text_left": {
+        "severity": "info",
+        "count": 1,
         "step": "text"
       }
     }
@@ -138,13 +149,17 @@
   },
   "output": {
     "path": "../../export/build_doc_/201401041111067328.pdf.govdoc.json.zst",
-    "sha256": "fc40dfea08d4155650a8850716ebcc1602a97d1ced8365ac81285d5e60deebd0",
-    "sha1": "S6YKY3KJ3W3EPXDYFKKPDBTIH3K4VGFE",
-    "size": 26424,
-    "revision": 36
+    "sha256": "e0f69326f5150c277f426467840888f3365a83bef7a09dce63661f6db0ce8da1",
+    "sha1": "PHB4OFGSVAFKGC6LG3X7GGLZH7TSZRBZ",
+    "size": 22574,
+    "revision": 39
   },
   "pages": 4,
-  "image_pages": 0,
+  "image_pages": 1,
   "fingerprint_applies": "4f093582ffd9ba6a",
-  "fingerprint": "71709043ca660c7f"
+  "unread_pages": 1,
+  "problem": {
+    "step": "page_ocr",
+    "reason": "indic: deferred to a batch (/Users/mukund/orgpedia/mahnew/mahsanit/flow/build_doc_/batches/not_sent.jsonl)"
+  }
 }
